@@ -1,919 +1,230 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BLOOMERA — Original Prints for Women Who Live Boldly</title>
-    <meta name="description" content="BLOOMERA designs original printed dresses, golf dresses, and seasonal collections for women who express joy through what they wear.">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --color-text: #2C2C2C;
-            --color-bg: #FFFFFF;
-            --color-cream: #FAF8F5;
-            --color-sage: #7A8B6F;
-            --color-sage-light: #E8EDE5;
-            --color-blush: #E8C4B8;
-            --color-gold: #C5A467;
-            --color-dark: #1E1E1E;
-            --font-display: 'Playfair Display', serif;
-            --font-body: 'DM Sans', sans-serif;
-            --radius: 8px;
-            --shadow-soft: 0 4px 24px rgba(0,0,0,0.06);
-            --shadow-hover: 0 8px 32px rgba(0,0,0,0.12);
-        }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BLOOMERA — Original Prints for Women Who Live Boldly</title>
+<meta name="description" content="BLOOMERA designs original printed dresses, golf dresses and seasonal collections for women who express themselves through what they wear.">
+<meta name="theme-color" content="#1E1E1E">
+<style>
+:root{
+  --ink:#262626;--muted:#777;--paper:#fff;--cream:#f7f4ef;--sage:#7b8b70;--sage2:#e8ede5;
+  --blush:#ead0c8;--gold:#b99a60;--dark:#1e1e1e;--line:#e8e5df;--radius:8px;
+  --serif:Georgia,"Times New Roman",serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --shadow:0 10px 30px rgba(25,25,25,.07);
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font-family:var(--sans);font-size:15px;line-height:1.6}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}img{max-width:100%;display:block}
+.container{width:min(1200px,calc(100% - 48px));margin:auto}.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--sage);font-weight:700}.serif{font-family:var(--serif);font-weight:500}.section{padding:88px 0}.section-head{text-align:center;margin-bottom:46px}.section-head h2{font:500 34px/1.15 var(--serif);margin:8px 0 12px}.section-head p{max-width:560px;margin:auto;color:var(--muted)}
+.announcement{background:var(--dark);color:#fff;text-align:center;padding:9px 16px;font-size:12px;letter-spacing:.5px}.announcement strong{color:#d8bb80}
+.header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}.nav{height:74px;display:flex;align-items:center;gap:28px}.logo{font:500 27px var(--serif);letter-spacing:2px;margin-right:20px}.navlinks{display:flex;gap:26px;align-items:center;flex:1}.navlinks a,.navbutton{font-size:12px;letter-spacing:1px;text-transform:uppercase;font-weight:650;background:none;border:0;color:var(--ink)}.navitem{position:relative}.dropdown{position:absolute;left:-18px;top:34px;width:220px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);padding:14px;display:none}.navitem:hover .dropdown,.navitem:focus-within .dropdown{display:block}.dropdown a{display:block;padding:9px 8px;font-size:12px;text-transform:none;letter-spacing:.2px}.actions{display:flex;gap:16px;align-items:center}.iconbtn{border:0;background:none;font-size:12px;letter-spacing:.6px;padding:6px}.count{display:inline-flex;min-width:18px;height:18px;border-radius:50%;align-items:center;justify-content:center;background:var(--sage);color:#fff;font-size:10px;margin-left:4px}.mobile-toggle{display:none;background:none;border:0;font-size:22px}.mobile-menu{display:none;border-top:1px solid var(--line);padding:12px 24px 20px}.mobile-menu a{display:block;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px;text-transform:uppercase;letter-spacing:1px}
 
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: var(--font-body);
-            color: var(--color-text);
-            background: var(--color-bg);
-            font-weight: 400;
-            font-size: 15px;
-            line-height: 1.6;
-            -webkit-font-smoothing: antialiased;
-            overflow-x: hidden;
-        }
-        a { color: inherit; text-decoration: none; transition: all 0.3s; }
-        a:hover { opacity: 0.7; }
-        a:focus-visible { outline: 2px solid var(--color-sage); outline-offset: 4px; }
-        img { display: block; width: 100%; height: 100%; object-fit: cover; }
-        button { cursor: pointer; border: none; font-family: var(--font-body); }
+.hero{position:relative;min-height:560px;background:linear-gradient(115deg,#718166,#394735 62%,#242a25);color:#fff;overflow:hidden}.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 35%,rgba(255,255,255,.18),transparent 28%),linear-gradient(90deg,rgba(0,0,0,.38),rgba(0,0,0,.06));pointer-events:none}.hero-art{position:absolute;right:-5%;bottom:-18%;width:55%;height:115%;opacity:.33;background:radial-gradient(ellipse at center,#d7c89e 0 8%,transparent 9%),radial-gradient(ellipse at 40% 35%,#d7c89e 0 6%,transparent 7%),radial-gradient(ellipse at 65% 60%,#d7c89e 0 7%,transparent 8%);filter:blur(1px);transform:rotate(-14deg)}.hero-inner{position:relative;z-index:2;min-height:560px;display:flex;align-items:center}.hero-copy{max-width:610px;padding:50px 0}.hero .eyebrow{color:#dfc27d}.hero h1{font:500 clamp(42px,6vw,70px)/1.05 var(--serif);margin:18px 0}.hero p{max-width:520px;font-size:16px;color:rgba(255,255,255,.86);margin:0 0 30px}.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid transparent;border-radius:6px;padding:13px 22px;font-size:12px;font-weight:750;letter-spacing:1.4px;text-transform:uppercase;transition:.2s}.btn-light{background:#fff;color:var(--dark)}.btn-dark{background:var(--dark);color:#fff}.btn-outline{background:transparent;border-color:var(--ink);color:var(--ink)}.btn:hover{transform:translateY(-1px);opacity:.9}.hero-dots{position:absolute;z-index:4;bottom:26px;left:50%;transform:translateX(-50%);display:flex;gap:9px}.dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.45);border:0}.dot.active{background:#fff;transform:scale(1.25)}
 
-        .announcement {
-            background: var(--color-dark);
-            color: #fff;
-            text-align: center;
-            padding: 10px 16px;
-            font-size: 12px;
-            letter-spacing: 1px;
-            font-weight: 400;
-        }
-        .announcement strong { color: var(--color-gold); }
+.values{display:grid;grid-template-columns:repeat(4,1fr);background:var(--cream);border-bottom:1px solid var(--line)}.value{padding:25px 18px;text-align:center;border-right:1px solid var(--line)}.value:last-child{border:0}.value strong{display:block;font-size:12px;letter-spacing:.7px}.value span{font-size:11px;color:var(--muted)}
 
-        .nav {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 18px 48px;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: var(--color-bg);
-            border-bottom: 1px solid rgba(0,0,0,0.05);
-        }
-        .nav-logo {
-            font-family: var(--font-display);
-            font-size: 26px;
-            font-weight: 500;
-            letter-spacing: 2px;
-        }
-        .nav-links {
-            display: flex;
-            gap: 32px;
-            list-style: none;
-            font-size: 13px;
-            font-weight: 500;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-        }
-        .nav-actions { display: flex; gap: 20px; font-size: 13px; font-weight: 500; }
+.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.category{min-height:380px;position:relative;overflow:hidden;border-radius:var(--radius);background:linear-gradient(145deg,#d7c7ba,#8d9a80)}.category:nth-child(2){background:linear-gradient(145deg,#a7b7a1,#4e6653)}.category:nth-child(3){background:linear-gradient(145deg,#c9b6a5,#6b4c45)}.category:nth-child(4){background:linear-gradient(145deg,#9b9da8,#4d4e58)}.category:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.3),transparent 20%),radial-gradient(circle at 70% 60%,rgba(255,255,255,.14),transparent 20%)}.category:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.65))}.category-content{position:absolute;z-index:2;left:22px;right:22px;bottom:22px;color:#fff}.category-content h3{font:500 25px var(--serif);margin:0 0 8px}.category-content span{font-size:11px;letter-spacing:1.4px;text-transform:uppercase}
 
-        .hero-slider {
-            position: relative;
-            height: 50vh;
-            min-height: 380px;
-            max-height: 500px;
-            overflow: hidden;
-        }
-        .hero-slide {
-            position: absolute;
-            inset: 0;
-            display: flex;
-            align-items: center;
-            opacity: 0;
-            transition: opacity 0.8s ease;
-        }
-        .hero-slide.active { opacity: 1; }
-        .hero-slide-bg { position: absolute; inset: 0; }
-        .hero-placeholder { width: 100%; height: 100%; }
-        .hero-slide-overlay {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(90deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.1) 60%, transparent 100%);
-        }
-        .hero-content {
-            position: relative;
-            z-index: 2;
-            padding: 0 80px;
-            max-width: 600px;
-            color: #fff;
-        }
-        .hero-eyebrow {
-            font-size: 11px;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            color: var(--color-gold);
-            margin-bottom: 20px;
-            font-weight: 500;
-        }
-        .hero-title {
-            font-family: var(--font-display);
-            font-size: clamp(36px, 4.5vw, 56px);
-            font-weight: 500;
-            line-height: 1.15;
-            margin-bottom: 20px;
-        }
-        .hero-desc {
-            font-size: 15px;
-            opacity: 0.9;
-            margin-bottom: 32px;
-            line-height: 1.7;
-            max-width: 420px;
-        }
-        .btn {
-            display: inline-block;
-            padding: 14px 36px;
-            font-size: 12px;
-            font-weight: 600;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-            border-radius: var(--radius);
-            transition: all 0.3s;
-        }
-        .btn-white { background: #fff; color: var(--color-dark); }
-        .btn-white:hover { background: var(--color-gold); color: #fff; opacity: 1; }
-        .btn-dark { background: var(--color-dark); color: #fff; }
-        .btn-dark:hover { background: var(--color-sage); opacity: 1; }
-        .btn-outline { background: transparent; border: 1.5px solid var(--color-dark); color: var(--color-dark); }
-        .btn-outline:hover { background: var(--color-dark); color: #fff; opacity: 1; }
+.products-wrap{background:var(--cream)}.product-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;position:relative;transition:.25s}.product-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.product-media{aspect-ratio:4/5;position:relative;background:linear-gradient(145deg,#e4d9d0,#a7b19d);overflow:hidden}.product-card:nth-child(2) .product-media{background:linear-gradient(145deg,#d7d1c1,#78866e)}.product-card:nth-child(3) .product-media{background:linear-gradient(145deg,#c5b6a8,#725c53)}.product-card:nth-child(4) .product-media{background:linear-gradient(145deg,#b8b9c0,#64656d)}.product-media:before{content:"";position:absolute;inset:14% 25% 0;background:linear-gradient(160deg,rgba(255,255,255,.3),rgba(255,255,255,0));border-radius:45% 45% 10% 10%;transform:skew(-4deg)}.product-badge{position:absolute;top:12px;left:12px;z-index:2;background:var(--sage);color:#fff;padding:4px 8px;border-radius:4px;font-size:9px;letter-spacing:1px;text-transform:uppercase}.product-body{padding:16px}.product-name{font-size:13px;font-weight:650;line-height:1.4}.product-meta{font-size:11px;color:var(--muted);margin-top:4px}.price{margin-top:8px;font-weight:700;color:var(--sage)}.product-actions{display:flex;gap:8px;margin-top:12px}.mini-btn{flex:1;padding:9px;border:1px solid var(--line);background:#fff;border-radius:5px;font-size:10px;text-transform:uppercase;letter-spacing:1px}.mini-btn.primary{background:var(--dark);border-color:var(--dark);color:#fff}
 
-        .hero-dots {
-            position: absolute;
-            bottom: 32px;
-            left: 50%;
-            transform: translateX(-50%);
-            display: flex;
-            gap: 10px;
-            z-index: 10;
-        }
-        .hero-dot {
-            width: 10px; height: 10px;
-            border-radius: 50%;
-            background: rgba(255,255,255,0.4);
-            cursor: pointer;
-            transition: all 0.3s;
-        }
-        .hero-dot.active { background: #fff; transform: scale(1.3); }
+.feature{display:grid;grid-template-columns:1fr 1fr;min-height:470px}.feature-art{background:linear-gradient(145deg,#d9d5bd,#73806b);position:relative;overflow:hidden}.feature-art:before{content:"BOTANICAL";position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.2);font:500 75px var(--serif);transform:rotate(-12deg)}.feature-copy{padding:70px 8%;background:var(--sage2);display:flex;flex-direction:column;justify-content:center}.feature-copy h2{font:500 40px/1.1 var(--serif);margin:10px 0 18px}.feature-copy p{max-width:460px;color:#5d6259;margin:0 0 26px}
 
-        .trust-bar {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            background: var(--color-cream);
-            border-bottom: 1px solid rgba(0,0,0,0.04);
-        }
-        .trust-item {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding: 32px 20px;
-            text-align: center;
-            border-right: 1px solid rgba(0,0,0,0.04);
-        }
-        .trust-item:last-child { border-right: none; }
-        .trust-icon { width: 36px; height: 36px; margin-bottom: 12px; opacity: 0.7; }
-        .trust-title { font-size: 13px; font-weight: 600; margin-bottom: 4px; }
-        .trust-desc { font-size: 11px; color: #888; }
+.occasion-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.occasion{min-height:270px;border-radius:var(--radius);position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:22px;color:#fff;background:linear-gradient(145deg,#9aa88f,#4f5d4a)}.occasion:nth-child(2){background:linear-gradient(145deg,#c6b5a5,#866f60)}.occasion:nth-child(3){background:linear-gradient(145deg,#9c8e8b,#554b4a)}.occasion:nth-child(4){background:linear-gradient(145deg,#a99483,#5b473a)}.occasion:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.62))}.occasion div{position:relative;z-index:2}.occasion h3{font:500 25px var(--serif);margin:0 0 5px}.occasion span{font-size:10px;text-transform:uppercase;letter-spacing:1.4px}
 
-        .categories { padding: 100px 48px; }
-        .section-header { text-align: center; margin-bottom: 56px; }
-        .section-eyebrow {
-            font-size: 11px;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            color: var(--color-sage);
-            font-weight: 600;
-            margin-bottom: 12px;
-        }
-        .section-title {
-            font-family: var(--font-display);
-            font-size: 32px;
-            font-weight: 500;
-            margin-bottom: 12px;
-        }
-        .section-desc { font-size: 14px; color: #777; max-width: 500px; margin: 0 auto; }
-        .category-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        .category-card {
-            position: relative;
-            aspect-ratio: 3/4;
-            border-radius: var(--radius);
-            overflow: hidden;
-            box-shadow: var(--shadow-soft);
-            transition: all 0.4s;
-        }
-        .category-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-hover); opacity: 1; }
-        .category-placeholder { width: 100%; height: 100%; }
-        .category-overlay {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(180deg, transparent 50%, rgba(0,0,0,0.6) 100%);
-        }
-        .category-label {
-            position: absolute;
-            bottom: 24px;
-            left: 24px;
-            color: #fff;
-            font-size: 16px;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-        }
+.story{display:grid;grid-template-columns:1fr 1fr}.story-art{min-height:470px;background:linear-gradient(145deg,#ddd3c6,#8b927f);position:relative}.story-art:before{content:"BLOOMERA";position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.25);font:italic 72px var(--serif);transform:rotate(-8deg)}.story-copy{padding:75px 9%;display:flex;flex-direction:column;justify-content:center}.story-copy h2{font:500 40px/1.12 var(--serif);margin:10px 0 18px}.story-copy p{color:#606060;max-width:470px}
 
-        .bestsellers { padding: 100px 48px; background: var(--color-cream); }
-        .product-scroll {
-            display: flex;
-            gap: 24px;
-            overflow-x: auto;
-            scroll-snap-type: x mandatory;
-            padding: 8px 0 24px;
-            max-width: 1200px;
-            margin: 0 auto;
-            scrollbar-width: none;
-        }
-        .product-scroll::-webkit-scrollbar { display: none; }
-        .product-card {
-            flex: 0 0 270px;
-            scroll-snap-align: start;
-            background: var(--color-bg);
-            border-radius: var(--radius);
-            overflow: hidden;
-            box-shadow: var(--shadow-soft);
-            transition: all 0.3s;
-        }
-        .product-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
-        .product-image { aspect-ratio: 1; overflow: hidden; position: relative; }
-        .product-badge {
-            position: absolute;
-            top: 12px; left: 12px;
-            background: var(--color-sage);
-            color: #fff;
-            font-size: 10px;
-            font-weight: 600;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            padding: 4px 10px;
-            border-radius: 4px;
-        }
-        .product-info { padding: 16px 20px 20px; }
-        .product-name { font-size: 14px; font-weight: 500; margin-bottom: 8px; line-height: 1.4; }
-        .product-price { font-size: 15px; font-weight: 600; color: var(--color-sage); }
+.social{background:var(--cream)}.ugc-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.ugc{aspect-ratio:1;border-radius:6px;background:linear-gradient(145deg,#d9cfc6,#8a9b82);position:relative;overflow:hidden}.ugc:nth-child(2){background:linear-gradient(145deg,#c5b7aa,#72645d)}.ugc:nth-child(3){background:linear-gradient(145deg,#cfd3c5,#7e8c72)}.ugc:nth-child(4){background:linear-gradient(145deg,#bdb4bd,#6f6870)}.ugc:nth-child(5){background:linear-gradient(145deg,#d3c2a9,#7e664d)}.ugc span{position:absolute;inset:auto 10px 10px;color:#fff;font-size:10px;letter-spacing:1px;text-transform:uppercase}
 
-        .collection-banner {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            min-height: 480px;
-        }
-        .collection-banner-image { overflow: hidden; }
-        .collection-banner-image .img-placeholder { height: 100%; }
-        .collection-banner-content {
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            padding: 80px 64px;
-            background: var(--color-sage-light);
-        }
-        .collection-banner-content .section-eyebrow { color: var(--color-sage); }
-        .collection-banner-content .section-title { text-align: left; margin-bottom: 20px; }
-        .collection-banner-text {
-            font-size: 15px;
-            color: #555;
-            line-height: 1.8;
-            max-width: 420px;
-            margin-bottom: 32px;
-        }
+.newsletter{background:var(--dark);color:#fff;text-align:center;padding:78px 0}.newsletter .eyebrow{color:#d8bb80}.newsletter h2{font:500 38px var(--serif);margin:8px 0 10px}.newsletter p{color:rgba(255,255,255,.65);max-width:520px;margin:auto}.form{display:flex;max-width:500px;margin:28px auto 0}.form input{flex:1;border:1px solid #4b4b4b;background:#292929;color:#fff;padding:14px 16px;outline:none}.form button{border:0;background:#c1a365;color:#fff;padding:0 20px;text-transform:uppercase;letter-spacing:1.2px;font-size:11px;font-weight:700}
 
-        .occasion { padding: 100px 48px; }
-        .occasion-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        .occasion-card {
-            position: relative;
-            aspect-ratio: 4/3;
-            border-radius: var(--radius);
-            overflow: hidden;
-            box-shadow: var(--shadow-soft);
-            transition: all 0.4s;
-        }
-        .occasion-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); opacity: 1; }
-        .occasion-overlay {
-            position: absolute;
-            inset: 0;
-            background: rgba(0,0,0,0.3);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            color: #fff;
-            text-align: center;
-            padding: 24px;
-        }
-        .occasion-name {
-            font-family: var(--font-display);
-            font-size: 24px;
-            font-weight: 500;
-            margin-bottom: 12px;
-        }
-        .occasion-cta {
-            font-size: 11px;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            border-bottom: 1px solid rgba(255,255,255,0.6);
-            padding-bottom: 2px;
-        }
+.footer{background:var(--dark);color:rgba(255,255,255,.65);border-top:1px solid #363636;padding:60px 0 28px}.footer-grid{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:40px}.footer h3{font:500 25px var(--serif);color:#fff;margin:0 0 14px}.footer h4{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#fff;margin:0 0 16px}.footer a{display:block;font-size:12px;margin:9px 0}.footer-bottom{text-align:center;border-top:1px solid #363636;margin-top:40px;padding-top:22px;font-size:11px}
 
-        .brand-story {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            min-height: 420px;
-        }
-        .brand-story-image { overflow: hidden; }
-        .brand-story-image .img-placeholder { height: 100%; }
-        .brand-story-content {
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            padding: 80px 64px;
-        }
-        .brand-story-content .section-title { text-align: left; margin-bottom: 20px; }
-        .brand-story-text {
-            font-size: 15px;
-            color: #555;
-            line-height: 1.8;
-            max-width: 420px;
-            margin-bottom: 32px;
-        }
+.page{padding:48px 0 90px}.breadcrumbs{font-size:11px;color:var(--muted);margin-bottom:24px}.page-title{font:500 44px var(--serif);margin:0 0 10px}.page-desc{max-width:650px;color:var(--muted);margin-bottom:34px}.toolbar{display:flex;justify-content:space-between;gap:16px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:26px}.filters{display:flex;gap:8px;flex-wrap:wrap}.select{border:1px solid var(--line);background:#fff;padding:9px 12px;font-size:12px}.collection-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.empty{text-align:center;padding:70px 20px;color:var(--muted);border:1px dashed var(--line)}
+.pdp{padding:48px 0 90px}.pdp-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gallery-item{aspect-ratio:4/5;border-radius:6px;background:linear-gradient(145deg,#ded5ca,#89957d);position:relative;overflow:hidden}.gallery-item:nth-child(2){background:linear-gradient(145deg,#cfc6b6,#687461)}.gallery-item:nth-child(3){background:linear-gradient(145deg,#cbb7ad,#755b52)}.gallery-item:nth-child(4){background:linear-gradient(145deg,#bbbcc2,#65666e)}.gallery-item:after{content:"BLOOMERA";position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.22);font:italic 32px var(--serif);transform:rotate(-12deg)}.pdp-info{position:sticky;top:110px;height:max-content}.pdp-crumb{font-size:11px;color:var(--sage);text-transform:uppercase;letter-spacing:1.4px}.pdp h1{font:500 40px/1.12 var(--serif);margin:10px 0}.pdp-price{font-size:19px;font-weight:700;margin:12px 0 22px}.pdp-copy{color:var(--muted);margin-bottom:24px}.label{font-size:11px;text-transform:uppercase;letter-spacing:1.4px;font-weight:700;margin:20px 0 10px}.swatches{display:flex;gap:8px}.swatch{border:1px solid var(--line);background:#fff;padding:9px 13px;font-size:11px}.swatch.active{border-color:var(--dark);background:var(--dark);color:#fff}.sizes{display:flex;gap:8px;flex-wrap:wrap}.size{min-width:44px;padding:9px 11px;border:1px solid var(--line);background:#fff;font-size:11px}.size.active{border-color:var(--dark);background:var(--dark);color:#fff}.qty{display:flex;align-items:center;border:1px solid var(--line);width:max-content;margin:16px 0}.qty button{width:36px;height:38px;background:#fff;border:0}.qty span{width:38px;text-align:center}.add{width:100%;padding:15px;background:var(--dark);color:#fff;border:0;border-radius:5px;text-transform:uppercase;letter-spacing:1.4px;font-weight:750;font-size:11px}.pdp-note{font-size:11px;color:var(--muted);margin-top:12px}.detail-blocks{margin-top:55px;border-top:1px solid var(--line)}.detail{padding:22px 0;border-bottom:1px solid var(--line)}.detail h3{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;margin:0 0 8px}.detail p{color:var(--muted);max-width:850px;margin:0}
 
-        .social-proof {
-            padding: 100px 48px;
-            background: var(--color-cream);
-            text-align: center;
-        }
-        .ugc-grid {
-            display: grid;
-            grid-template-columns: repeat(5, 1fr);
-            gap: 12px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        .ugc-item {
-            aspect-ratio: 1;
-            border-radius: var(--radius);
-            overflow: hidden;
-            position: relative;
-            cursor: pointer;
-        }
-        .ugc-item .img-placeholder { transition: transform 0.4s; }
-        .ugc-item:hover .img-placeholder { transform: scale(1.08); }
-        .ugc-overlay {
-            position: absolute;
-            inset: 0;
-            background: rgba(0,0,0,0.3);
-            opacity: 0;
-            transition: opacity 0.3s;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #fff;
-            font-size: 20px;
-        }
-        .ugc-item:hover .ugc-overlay { opacity: 1; }
+.cart-page{padding:50px 0 90px}.cart-layout{display:grid;grid-template-columns:1fr 360px;gap:40px}.cart-item{display:grid;grid-template-columns:110px 1fr auto;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}.cart-thumb{height:135px;border-radius:5px;background:linear-gradient(145deg,#d9d0c7,#87947b)}.cart-name{font-weight:700}.cart-meta{font-size:12px;color:var(--muted);margin-top:5px}.cart-price{font-weight:700}.cart-controls{display:flex;align-items:center;gap:10px;margin-top:16px}.cart-controls button{border:1px solid var(--line);background:#fff;width:28px;height:28px}.summary{background:var(--cream);padding:26px;border-radius:7px;height:max-content}.summary h2{font:500 28px var(--serif);margin:0 0 20px}.sumrow{display:flex;justify-content:space-between;padding:8px 0;font-size:13px}.sumtotal{border-top:1px solid var(--line);margin-top:10px;padding-top:16px;font-weight:800}.checkout{width:100%;margin-top:18px;border:0;background:var(--dark);color:#fff;padding:14px;text-transform:uppercase;letter-spacing:1.2px;font-weight:750;font-size:11px}
 
-        .newsletter {
-            padding: 100px 48px;
-            text-align: center;
-            background: var(--color-dark);
-            color: #fff;
-        }
-        .newsletter .section-eyebrow { color: var(--color-gold); }
-        .newsletter .section-title { color: #fff; }
-        .newsletter .section-desc { color: rgba(255,255,255,0.6); }
-        .newsletter-form {
-            display: flex;
-            max-width: 460px;
-            margin: 36px auto 0;
-            border-radius: var(--radius);
-            overflow: hidden;
-        }
-        .newsletter-input {
-            flex: 1;
-            padding: 16px 20px;
-            border: none;
-            font-family: var(--font-body);
-            font-size: 13px;
-            outline: none;
-            background: rgba(255,255,255,0.1);
-            color: #fff;
-        }
-        .newsletter-input::placeholder { color: rgba(255,255,255,0.4); }
-        .newsletter-btn {
-            padding: 16px 28px;
-            background: var(--color-gold);
-            color: #fff;
-            font-size: 12px;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-            font-weight: 600;
-            transition: background 0.3s;
-        }
-        .newsletter-btn:hover { background: var(--color-sage); }
+.search-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:100;display:none}.search-panel{background:#fff;padding:30px;max-width:760px;margin:0 auto;min-height:250px}.search-panel.open{display:block}.search-top{display:flex;gap:10px}.search-top input{flex:1;padding:13px;border:1px solid var(--line);font-size:16px}.close{background:none;border:0;font-size:24px}.search-results{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:20px}.result{padding:12px;border:1px solid var(--line);font-size:13px}.toast{position:fixed;right:20px;bottom:20px;background:var(--dark);color:#fff;padding:13px 16px;border-radius:5px;font-size:12px;z-index:200;opacity:0;transform:translateY(10px);transition:.25s}.toast.show{opacity:1;transform:none}
 
-        .footer {
-            padding: 72px 48px 40px;
-            background: var(--color-dark);
-            color: rgba(255,255,255,0.7);
-            border-top: 1px solid rgba(255,255,255,0.06);
-        }
-        .footer-grid {
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr 1fr;
-            gap: 48px;
-            max-width: 1200px;
-            margin: 0 auto 56px;
-        }
-        .footer-brand {
-            font-family: var(--font-display);
-            font-size: 22px;
-            color: #fff;
-            margin-bottom: 16px;
-        }
-        .footer-tagline { font-size: 13px; line-height: 1.7; max-width: 280px; }
-        .footer-col h4 {
-            font-size: 11px;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            color: #fff;
-            font-weight: 600;
-            margin-bottom: 20px;
-        }
-        .footer-col ul { list-style: none; }
-        .footer-col li { margin-bottom: 10px; }
-        .footer-col a { font-size: 13px; color: rgba(255,255,255,0.6); }
-        .footer-col a:hover { color: #fff; opacity: 1; }
-        .footer-bottom {
-            text-align: center;
-            font-size: 12px;
-            color: rgba(255,255,255,0.4);
-            padding-top: 32px;
-            border-top: 1px solid rgba(255,255,255,0.06);
-        }
-
-        .img-placeholder {
-            width: 100%;
-            height: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 12px;
-            color: rgba(255,255,255,0.6);
-            font-weight: 500;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-        }
-
-        @media (max-width: 1024px) {
-            .category-grid { grid-template-columns: repeat(2, 1fr); }
-            .occasion-grid { grid-template-columns: repeat(2, 1fr); }
-            .product-card { flex: 0 0 240px; }
-            .collection-banner { grid-template-columns: 1fr; }
-            .brand-story { grid-template-columns: 1fr; }
-            .brand-story-image { min-height: 320px; }
-            .ugc-grid { grid-template-columns: repeat(3, 1fr); }
-            .trust-bar { grid-template-columns: repeat(2, 1fr); }
-        }
-        @media (max-width: 768px) {
-            .nav { padding: 16px 20px; }
-            .nav-links { display: none; }
-            .hero-slider { height: 60vh; min-height: 400px; }
-            .hero-content { padding: 0 24px; }
-            .hero-title { font-size: 28px; }
-            .categories { padding: 64px 20px; }
-            .category-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
-            .bestsellers { padding: 64px 20px; }
-            .product-card { flex: 0 0 200px; }
-            .occasion { padding: 64px 20px; }
-            .occasion-grid { grid-template-columns: 1fr; }
-            .social-proof { padding: 64px 20px; }
-            .ugc-grid { grid-template-columns: repeat(2, 1fr); }
-            .newsletter { padding: 64px 20px; }
-            .footer { padding: 48px 20px 32px; }
-            .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
-            .collection-banner-content { padding: 48px 24px; }
-            .brand-story-content { padding: 48px 24px; }
-        }
-        @media (prefers-reduced-motion: reduce) {
-            * { transition: none !important; }
-        }
-    </style>
+@media(max-width:1000px){.navlinks{gap:15px}.category-grid,.collection-grid{grid-template-columns:repeat(2,1fr)}.product-row{grid-template-columns:repeat(2,1fr)}.occasion-grid{grid-template-columns:repeat(2,1fr)}.values{grid-template-columns:repeat(2,1fr)}.value:nth-child(2){border-right:0}.value:nth-child(-n+2){border-bottom:1px solid var(--line)}.ugc-grid{grid-template-columns:repeat(3,1fr)}.pdp-grid{grid-template-columns:1fr}.pdp-info{position:static}.cart-layout{grid-template-columns:1fr}.footer-grid{grid-template-columns:2fr 1fr 1fr}}
+@media(max-width:760px){.container{width:min(100% - 32px,1200px)}.nav{height:64px}.navlinks{display:none}.mobile-toggle{display:block}.logo{font-size:24px;margin-right:auto}.actions{gap:5px}.actions .account{display:none}.hero,.hero-inner{min-height:540px}.hero-copy{padding:40px 0}.hero h1{font-size:45px}.values{grid-template-columns:1fr 1fr}.value{padding:20px 10px}.section{padding:65px 0}.section-head{margin-bottom:32px}.category-grid,.product-row,.occasion-grid,.collection-grid{grid-template-columns:1fr 1fr;gap:12px}.category{min-height:250px}.category-content h3{font-size:20px}.feature,.story{grid-template-columns:1fr}.feature-art,.story-art{min-height:300px}.feature-copy,.story-copy{padding:52px 24px}.feature-copy h2,.story-copy h2{font-size:34px}.ugc-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}.gallery{grid-template-columns:1fr 1fr}.pdp h1{font-size:34px}.cart-item{grid-template-columns:82px 1fr}.cart-price{grid-column:2}.cart-thumb{height:104px}.toolbar{align-items:flex-start;flex-direction:column}.form{flex-direction:column;gap:8px}.form button{padding:14px}.mobile-menu.open{display:block}}
+@media(max-width:430px){.category-grid,.product-row,.collection-grid{grid-template-columns:1fr 1fr}.hero h1{font-size:39px}.page-title{font-size:36px}.product-body{padding:12px}.product-actions .mini-btn:first-child{display:none}.occasion{min-height:210px}.ugc-grid{gap:7px}}
+</style>
 </head>
 <body>
-    <!-- Announcement Bar -->
-    <div class="announcement">
-        FREE SHIPPING on orders over <strong>$59</strong> · New arrivals every week · Use code <strong>BLOOM15</strong> for 15% off first order
-    </div>
+<div class="announcement">FREE SHIPPING on orders over <strong>$59</strong> · New prints drop regularly · Use code <strong>BLOOM15</strong> for 15% off first order</div>
 
-    <!-- Navigation -->
-    <nav class="nav" role="navigation" aria-label="Main navigation">
-        <a href="#" class="nav-logo">BLOOMERA</a>
-        <ul class="nav-links">
-            <li><a href="#">New Arrivals</a></li>
-            <li><a href="#">Dresses</a></li>
-            <li><a href="#">Golf</a></li>
-            <li><a href="#">Holiday</a></li>
-            <li><a href="#">Best Sellers</a></li>
-            <li><a href="#">About</a></li>
-        </ul>
-        <div class="nav-actions">
-            <a href="#" aria-label="Search">Search</a>
-            <a href="#" aria-label="Account">Account</a>
-            <a href="#" aria-label="Shopping cart">Cart (0)</a>
-        </div>
+<header class="header">
+  <div class="nav container">
+    <button class="mobile-toggle" aria-label="Open menu" onclick="toggleMobile()">☰</button>
+    <a class="logo" href="#/">BLOOMERA</a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#/collections/new-arrivals">New Arrivals</a>
+      <div class="navitem"><button class="navbutton">Dresses ▾</button><div class="dropdown">
+        <a href="#/collections/dresses">All Dresses</a><a href="#/collections/dresses/midi">Midi Dresses</a><a href="#/collections/dresses/mini">Mini Dresses</a><a href="#/collections/dresses/maxi">Maxi Dresses</a>
+      </div></div>
+      <div class="navitem"><button class="navbutton">Golf ▾</button><div class="dropdown">
+        <a href="#/collections/golf">All Golf</a><a href="#/collections/golf/golf-dresses">Golf Dresses</a><a href="#/collections/golf/golf-skirts">Golf Skirts</a><a href="#/collections/golf/golf-polos">Golf Polos</a>
+      </div></div>
+      <div class="navitem"><button class="navbutton">Holiday ▾</button><div class="dropdown">
+        <a href="#/collections/holiday">All Holiday</a><a href="#/collections/holiday/halloween">Halloween</a><a href="#/collections/holiday/thanksgiving">Thanksgiving</a><a href="#/collections/holiday/christmas">Christmas</a><a href="#/collections/holiday/valentines-day">Valentine's Day</a><a href="#/collections/holiday/4th-of-july">4th of July</a>
+      </div></div>
+      <a href="#/collections/best-sellers">Best Sellers</a>
+      <div class="navitem"><button class="navbutton">About ▾</button><div class="dropdown">
+        <a href="#/pages/about">Our Story</a><a href="#/pages/our-prints">Our Prints</a><a href="#/blogs/journal">Journal</a>
+      </div></div>
     </nav>
+    <div class="actions">
+      <button class="iconbtn" onclick="openSearch()" aria-label="Search">Search</button>
+      <button class="iconbtn account" onclick="toast('Customer accounts will connect when the commerce backend is added.')">Account</button>
+      <a class="iconbtn" href="#/cart" aria-label="Shopping cart">Cart <span class="count" id="cartCount">0</span></a>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#/collections/new-arrivals" onclick="toggleMobile()">New Arrivals</a>
+    <a href="#/collections/dresses" onclick="toggleMobile()">Dresses</a>
+    <a href="#/collections/golf" onclick="toggleMobile()">Golf</a>
+    <a href="#/collections/holiday" onclick="toggleMobile()">Holiday</a>
+    <a href="#/collections/best-sellers" onclick="toggleMobile()">Best Sellers</a>
+    <a href="#/pages/about" onclick="toggleMobile()">About</a>
+    <a href="#/cart" onclick="toggleMobile()">Cart</a>
+  </div>
+</header>
 
-    <main>
-        <!-- Hero Slider -->
-        <section class="hero-slider" aria-label="Featured promotions">
-            <div class="hero-slide active">
-                <div class="hero-slide-bg">
-                    <div class="hero-placeholder" style="background: linear-gradient(135deg, #7A8B6F 0%, #5a6b4f 100%);" role="img" aria-label="Original print dresses"></div>
-                </div>
-                <div class="hero-slide-overlay"></div>
-                <div class="hero-content">
-                    <p class="hero-eyebrow">Original Prints</p>
-                    <h1 class="hero-title">Prints Designed<br>to Be Yours Alone</h1>
-                    <p class="hero-desc">Every BLOOMERA print is created in-house and produced in limited quantities. When you wear it, you own the pattern.</p>
-                    <a href="#" class="btn btn-white">Shop New Arrivals</a>
-                </div>
-            </div>
-            <div class="hero-slide">
-                <div class="hero-slide-bg">
-                    <div class="hero-placeholder" style="background: linear-gradient(135deg, #4a7c59 0%, #2d5a3f 100%);" role="img" aria-label="Golf dress collection"></div>
-                </div>
-                <div class="hero-slide-overlay"></div>
-                <div class="hero-content">
-                    <p class="hero-eyebrow">Golf Collection</p>
-                    <h2 class="hero-title">Stand Out<br>on the Course</h2>
-                    <p class="hero-desc">Golf dresses with prints you won't see on anyone else at the club. Designed for movement, made for confidence.</p>
-                    <a href="#" class="btn btn-white">Shop Golf</a>
-                </div>
-            </div>
-            <div class="hero-slide">
-                <div class="hero-slide-bg">
-                    <div class="hero-placeholder" style="background: linear-gradient(135deg, #1A1A2E 0%, #FF6B35 100%);" role="img" aria-label="Halloween collection"></div>
-                </div>
-                <div class="hero-slide-overlay"></div>
-                <div class="hero-content">
-                    <p class="hero-eyebrow">Fall 2026</p>
-                    <h2 class="hero-title">Halloween<br>Collection Is Here</h2>
-                    <p class="hero-desc">Spooky-cute prints for parties, trick-or-treating, and every October moment in between.</p>
-                    <a href="#" class="btn btn-white">Shop Halloween</a>
-                </div>
-            </div>
-            <div class="hero-dots">
-                <span class="hero-dot active" data-slide="0"></span>
-                <span class="hero-dot" data-slide="1"></span>
-                <span class="hero-dot" data-slide="2"></span>
-            </div>
-        </section>
+<div id="app"></div>
 
-        <!-- Brand Values Trust Bar -->
-        <section class="trust-bar" aria-label="Brand values">
-            <div class="trust-item">
-                <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-                <span class="trust-title">Original Designs</span>
-                <span class="trust-desc">Created in-house, not sourced</span>
-            </div>
-            <div class="trust-item">
-                <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
-                <span class="trust-title">Made to Order</span>
-                <span class="trust-desc">Printed only when you order</span>
-            </div>
-            <div class="trust-item">
-                <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-                <span class="trust-title">Free U.S. Shipping</span>
-                <span class="trust-desc">On orders over $59</span>
-            </div>
-            <div class="trust-item">
-                <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                <span class="trust-title">Secure Checkout</span>
-                <span class="trust-desc">SSL encrypted payment</span>
-            </div>
-        </section>
+<div class="search-overlay" id="searchOverlay" onclick="if(event.target===this)closeSearch()">
+  <div class="search-panel">
+    <div class="search-top"><input id="searchInput" placeholder="Search products, prints or collections..." oninput="runSearch(this.value)"><button class="close" onclick="closeSearch()">×</button></div>
+    <div id="searchResults" class="search-results"></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
 
-        <!-- Shop by Category -->
-        <section class="categories">
-            <div class="section-header">
-                <p class="section-eyebrow">Explore</p>
-                <h2 class="section-title">Shop by Category</h2>
-                <p class="section-desc">From the fairway to the holiday party — prints for every part of your life.</p>
-            </div>
-            <div class="category-grid">
-                <a href="#" class="category-card">
-                    <div class="category-placeholder" style="background: linear-gradient(135deg, #E8C4B8 0%, #d4a090 100%);"></div>
-                    <div class="category-overlay"></div>
-                    <span class="category-label">Dresses</span>
-                </a>
-                <a href="#" class="category-card">
-                    <div class="category-placeholder" style="background: linear-gradient(135deg, #7A8B6F 0%, #5a6b4f 100%);"></div>
-                    <div class="category-overlay"></div>
-                    <span class="category-label">Golf Dresses</span>
-                </a>
-                <a href="#" class="category-card">
-                    <div class="category-placeholder" style="background: linear-gradient(135deg, #C5A467 0%, #a08040 100%);"></div>
-                    <div class="category-overlay"></div>
-                    <span class="category-label">Golf Skirts</span>
-                </a>
-                <a href="#" class="category-card">
-                    <div class="category-placeholder" style="background: linear-gradient(135deg, #1A1A2E 0%, #FF6B35 100%);"></div>
-                    <div class="category-overlay"></div>
-                    <span class="category-label">Holiday Edit</span>
-                </a>
-            </div>
-        </section>
+<script>
+const products=[
+{id:'p1',slug:'botanical-garden-midi-dress',name:'Botanical Garden Midi Dress',category:'dresses',sub:'midi',price:58,collection:['dresses','new-arrivals','prints/florals'],print:'Florals',badge:'New',desc:'A statement midi silhouette built around an original botanical print.',story:'The Botanical Garden print pairs organic florals with a vintage-inspired palette.',tags:['dress','midi','floral','brunch']},
+{id:'p2',slug:'floral-golf-dress',name:'Floral Golf Dress with Built-in Shorts',category:'golf',sub:'golf-dresses',price:48,collection:['golf','best-sellers','new-arrivals','prints/florals'],print:'Florals',badge:'Best Seller',desc:'A printed golf dress designed to bring personality to the course.',story:'A playful floral composition designed for confident days on the fairway.',tags:['golf','dress','floral']},
+{id:'p3',slug:'halloween-midnight-print-dress',name:'Midnight Halloween Print Dress',category:'holiday',sub:'halloween',price:52,collection:['holiday','halloween','new-arrivals','prints/seasonal'],print:'Seasonal',badge:'Seasonal',desc:'A playful Halloween print for parties, gatherings and October nights.',story:'Dark botanicals, playful motifs and a little seasonal mischief.',tags:['halloween','holiday','dress']},
+{id:'p4',slug:'coastal-print-maxi-dress',name:'Coastal Print Maxi Dress',category:'dresses',sub:'maxi',price:64,collection:['dresses','new-arrivals','prints/abstract'],print:'Abstract',badge:'New',desc:'A flowing maxi silhouette with an expressive coastal-inspired print.',story:'Inspired by warm horizons, coastal gardens and late-afternoon light.',tags:['dress','maxi','abstract','summer']},
+{id:'p5',slug:'sleeveless-golf-polo',name:'Sleeveless Golf Polo',category:'golf',sub:'golf-polos',price:42,collection:['golf','best-sellers'],print:'Botanical',badge:'Best Seller',desc:'A polished sleeveless polo designed for an expressive golf wardrobe.',story:'A clean silhouette that lets the print do the talking.',tags:['golf','polo']},
+{id:'p6',slug:'three-quarter-zip-golf-polo',name:'3/4-Sleeve Zip Golf Polo',category:'golf',sub:'golf-polos',price:48,collection:['golf','best-sellers'],print:'Botanical',badge:'Best Seller',desc:'A versatile printed polo for the course and beyond.',story:'Designed to move easily from golf day to post-round plans.',tags:['golf','polo']},
+{id:'p7',slug:'floral-mini-sundress',name:'Floral Mini Sundress with Pockets',category:'dresses',sub:'mini',price:58,collection:['dresses','best-sellers','prints/florals'],print:'Florals',badge:'Best Seller',desc:'A feminine mini sundress with an expressive floral print and pockets.',story:'Bright florals designed for brunches, weekends and sunny afternoons.',tags:['dress','mini','floral','brunch']},
+{id:'p8',slug:'strappy-mini-sundress',name:'Strappy Mini Sundress',category:'dresses',sub:'mini',price:28,collection:['dresses','new-arrivals'],print:'Seasonal',badge:'New',desc:'An easy printed mini for warm days and casual plans.',story:'A simple silhouette made playful through print.',tags:['dress','mini','summer']},
+{id:'p9',slug:'autumn-botanical-midi',name:'Autumn Botanical Midi Dress',category:'dresses',sub:'midi',price:62,collection:['dresses','prints/seasonal'],print:'Seasonal',badge:'Seasonal',desc:'Warm autumn botanicals on a versatile midi silhouette.',story:'A fall palette inspired by leaves, gardens and harvest textures.',tags:['dress','midi','fall','seasonal']},
+{id:'p10',slug:'holiday-party-print-dress',name:'Holiday Party Print Dress',category:'holiday',sub:'christmas',price:56,collection:['holiday','christmas','prints/seasonal'],print:'Seasonal',badge:'Seasonal',desc:'A festive print designed for holiday gatherings and parties.',story:'A celebratory print built for the season of getting dressed up.',tags:['holiday','christmas','dress']}
+];
 
-        <!-- Best Sellers -->
-        <section class="bestsellers">
-            <div class="section-header">
-                <p class="section-eyebrow">Fan Favorites</p>
-                <h2 class="section-title">Best Sellers</h2>
-                <p class="section-desc">The prints our customers come back for again and again.</p>
-            </div>
-            <div class="product-scroll">
-                <div class="product-card">
-                    <a href="#" class="product-image" aria-label="2-in-1 Golf Dress with Built-in Shorts">
-                        <img src="https://m.media-amazon.com/images/I/61JtC5P-76L._AC_SL1500_.jpg" alt="2-in-1 Golf Dress with Built-in Shorts" loading="lazy">
-                    </a>
-                    <div class="product-info">
-                        <p class="product-name">2-in-1 Golf Dress with Built-in Shorts</p>
-                        <p class="product-price">$48.00</p>
-                    </div>
-                </div>
-                <div class="product-card">
-                    <a href="#" class="product-image" aria-label="Sleeveless Floral Sundress with Pockets">
-                        <img src="https://m.media-amazon.com/images/I/71c0TwBTLFL._AC_SL1500_.jpg" alt="Sleeveless Floral Sundress with Pockets" loading="lazy">
-                    </a>
-                    <div class="product-info">
-                        <p class="product-name">Sleeveless Floral Sundress with Pockets</p>
-                        <p class="product-price">$58.00</p>
-                    </div>
-                </div>
-                <div class="product-card">
-                    <a href="#" class="product-image" aria-label="V-Neck Print Blouse, 3/4 Sleeve">
-                        <img src="https://m.media-amazon.com/images/I/71ABzst-H8L._AC_SL1500_.jpg" alt="V-Neck Print Blouse, 3/4 Sleeve" loading="lazy">
-                    </a>
-                    <div class="product-info">
-                        <p class="product-name">V-Neck Print Blouse, 3/4 Sleeve</p>
-                        <p class="product-price">$42.00</p>
-                    </div>
-                </div>
-                <div class="product-card">
-                    <a href="#" class="product-image" aria-label="Sleeveless Golf Polo Shirt">
-                        <img src="https://m.media-amazon.com/images/I/61tfzIyTwwL._AC_SL1500_.jpg" alt="Sleeveless Golf Polo Shirt" loading="lazy">
-                    </a>
-                    <div class="product-info">
-                        <p class="product-name">Sleeveless Golf Polo Shirt</p>
-                        <p class="product-price">$42.00</p>
-                    </div>
-                </div>
-                <div class="product-card">
-                    <a href="#" class="product-image" aria-label="3/4-Sleeve Zip Golf Polo">
-                        <img src="https://m.media-amazon.com/images/I/71Z-be5JQKL._AC_SL1500_.jpg" alt="3/4-Sleeve Zip Golf Polo" loading="lazy">
-                    </a>
-                    <div class="product-info">
-                        <p class="product-name">3/4-Sleeve Zip Golf Polo</p>
-                        <p class="product-price">$48.00</p>
-                    </div>
-                </div>
-                <div class="product-card">
-                    <a href="#" class="product-image" aria-label="Strappy Mini Sundress">
-                        <div class="img-placeholder" style="background: linear-gradient(135deg, #d4a6b8 0%, #b88a9c 100%);">Image Pending</div>
-                    </a>
-                    <div class="product-info">
-                        <p class="product-name">Strappy Mini Sundress</p>
-                        <p class="product-price">$28.00</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+const collections={
+'new-arrivals':{title:'New Arrivals',desc:'Fresh original prints and new silhouettes, designed to keep your wardrobe feeling personal.',filter:p=>p.collection.includes('new-arrivals')},
+'dresses':{title:"Women's Printed Dresses",desc:'Original printed dresses designed for everyday moments, special occasions, and everything in between.',filter:p=>p.category==='dresses'},
+'dresses/midi':{title:'Midi Dresses',desc:'Printed midi silhouettes with a balance of ease, movement and personality.',filter:p=>p.category==='dresses'&&p.sub==='midi'},
+'dresses/mini':{title:'Mini Dresses',desc:'Playful printed mini dresses for sunny days, brunches and nights out.',filter:p=>p.category==='dresses'&&p.sub==='mini'},
+'dresses/maxi':{title:'Maxi Dresses',desc:'Expressive printed maxis designed for a little more drama.',filter:p=>p.category==='dresses'&&p.sub==='maxi'},
+'golf':{title:'Golf Collection',desc:'Printed golf apparel that brings personality to the course.',filter:p=>p.category==='golf'},
+'golf/golf-dresses':{title:"Women's Golf Dresses",desc:'Printed golf dresses designed to bring personality to the course.',filter:p=>p.category==='golf'&&p.sub==='golf-dresses'},
+'golf/golf-skirts':{title:'Golf Skirts',desc:'Print-forward golf skirts designed for confident days on the course.',filter:p=>p.category==='golf'&&p.sub==='golf-skirts'},
+'golf/golf-polos':{title:'Golf Polos',desc:'Printed polos that move easily from the course to the rest of your day.',filter:p=>p.category==='golf'&&p.sub==='golf-polos'},
+'holiday':{title:'Holiday Collection',desc:'Seasonal prints made for parties, gatherings and the moments that make each season memorable.',filter:p=>p.category==='holiday'},
+'holiday/halloween':{title:"Women's Halloween Dresses & Printed Apparel",desc:'Playful Halloween prints designed for parties, gatherings and seasonal moments.',filter:p=>p.collection.includes('halloween')},
+'holiday/thanksgiving':{title:"Thanksgiving Collection",desc:'Warm seasonal prints for November gatherings.',filter:p=>p.collection.includes('thanksgiving')},
+'holiday/christmas':{title:'Christmas Collection',desc:'Festive prints for holiday parties, dinners and gifting season.',filter:p=>p.collection.includes('christmas')},
+'holiday/valentines-day':{title:"Valentine's Day Collection",desc:'Playful prints for date nights and February celebrations.',filter:p=>p.collection.includes('valentines-day')},
+'holiday/4th-of-july':{title:'4th of July Collection',desc:'Statement prints for summer celebrations.',filter:p=>p.collection.includes('4th-of-july')},
+'best-sellers':{title:'Best Sellers',desc:'The prints customers reach for again and again.',filter:p=>p.badge==='Best Seller'},
+'prints/florals':{title:'Floral Prints',desc:'Original floral compositions across dresses and golf styles.',filter:p=>p.print==='Florals'},
+'prints/animals':{title:'Animal Prints',desc:'Playful animal-inspired original prints.',filter:p=>p.print==='Animals'},
+'prints/abstract':{title:'Abstract Prints',desc:'Expressive prints inspired by color, shape and movement.',filter:p=>p.print==='Abstract'},
+'prints/seasonal':{title:'Seasonal Prints',desc:'Limited-time seasonal stories across the BLOOMERA wardrobe.',filter:p=>p.print==='Seasonal'}
+};
 
-        <!-- Featured Collection: Halloween -->
-        <section class="collection-banner">
-            <div class="collection-banner-image">
-                <div class="img-placeholder" style="background: linear-gradient(135deg, #1A1A2E 0%, #3d1a5e 50%, #FF6B35 100%);">Halloween Collection</div>
-            </div>
-            <div class="collection-banner-content">
-                <p class="section-eyebrow">Featured Collection</p>
-                <h2 class="section-title">Halloween 2026</h2>
-                <p class="collection-banner-text">Our Fall collection brings original spooky-meets-chic prints to dresses, golf wear, and accessories. From subtle autumn motifs to bold Halloween patterns — designed so you can wear them all October long, not just on the 31st.</p>
-                <a href="#" class="btn btn-outline">Shop Halloween</a>
-            </div>
-        </section>
-
-        <!-- Seasonal Edit -->
-        <section class="categories" style="background: var(--color-cream);">
-            <div class="section-header">
-                <p class="section-eyebrow">Just Dropped</p>
-                <h2 class="section-title">The Fall Edit</h2>
-                <p class="section-desc">Autumn-inspired prints in warm tones — from subtle leaves to harvest motifs.</p>
-            </div>
-            <div class="category-grid" style="grid-template-columns: repeat(3, 1fr);">
-                <a href="#" class="category-card">
-                    <div class="category-placeholder" style="background: linear-gradient(135deg, #8B5E3C 0%, #D4A76A 100%);"></div>
-                    <div class="category-overlay"></div>
-                    <span class="category-label">Autumn Florals</span>
-                </a>
-                <a href="#" class="category-card">
-                    <div class="category-placeholder" style="background: linear-gradient(135deg, #2D4A22 0%, #7A8B6F 100%);"></div>
-                    <div class="category-overlay"></div>
-                    <span class="category-label">Dark Botanicals</span>
-                </a>
-                <a href="#" class="category-card">
-                    <div class="category-placeholder" style="background: linear-gradient(135deg, #4a2040 0%, #FF6B35 100%);"></div>
-                    <div class="category-overlay"></div>
-                    <span class="category-label">Halloween Prints</span>
-                </a>
-            </div>
-        </section>
-
-        <!-- Shop by Occasion -->
-        <section class="occasion">
-            <div class="section-header">
-                <p class="section-eyebrow">Wear It To</p>
-                <h2 class="section-title">Shop by Occasion</h2>
-                <p class="section-desc">Find the right print for the right moment.</p>
-            </div>
-            <div class="occasion-grid">
-                <a href="#" class="occasion-card">
-                    <div class="img-placeholder" style="background: linear-gradient(135deg, #4a7c59 0%, #2d5a3f 100%);">Golf</div>
-                    <div class="occasion-overlay">
-                        <span class="occasion-name">On the Course</span>
-                        <span class="occasion-cta">Shop Golf</span>
-                    </div>
-                </a>
-                <a href="#" class="occasion-card">
-                    <div class="img-placeholder" style="background: linear-gradient(135deg, #C5A467 0%, #8B5E3C 100%);">Party</div>
-                    <div class="occasion-overlay">
-                        <span class="occasion-name">Holiday Parties</span>
-                        <span class="occasion-cta">Shop Party Dresses</span>
-                    </div>
-                </a>
-                <a href="#" class="occasion-card">
-                    <div class="img-placeholder" style="background: linear-gradient(135deg, #E8C4B8 0%, #d4a090 100%);">Everyday</div>
-                    <div class="occasion-overlay">
-                        <span class="occasion-name">Everyday Wear</span>
-                        <span class="occasion-cta">Shop Casual Dresses</span>
-                    </div>
-                </a>
-            </div>
-        </section>
-
-        <!-- Brand Story -->
-        <section class="brand-story">
-            <div class="brand-story-image">
-                <div class="img-placeholder" style="background: linear-gradient(135deg, #E8EDE5 0%, #7A8B6F 100%);">Design Studio</div>
-            </div>
-            <div class="brand-story-content">
-                <p class="section-eyebrow">Our Story</p>
-                <h2 class="section-title">Every Print Starts<br>With an Original Design</h2>
-                <p class="brand-story-text">BLOOMERA prints are created in-house by our design team. Each pattern begins as an original composition — not licensed, not sourced from a print library. We design for women who want to wear something no one else at the table, the course, or the party will have on.</p>
-                <a href="#" class="btn btn-outline">Learn More About Us</a>
-            </div>
-        </section>
-
-        <!-- UGC / Community -->
-        <section class="social-proof">
-            <div class="section-header">
-                <p class="section-eyebrow">@bloomera</p>
-                <h2 class="section-title">Wear It Your Way</h2>
-                <p class="section-desc">Tag us in your BLOOMERA looks for a chance to be featured.</p>
-            </div>
-            <div class="ugc-grid">
-                <div class="ugc-item">
-                    <div class="img-placeholder" style="background: linear-gradient(135deg, #E8C4B8, #c9a090);">UGC</div>
-                    <div class="ugc-overlay">@</div>
-                </div>
-                <div class="ugc-item">
-                    <div class="img-placeholder" style="background: linear-gradient(135deg, #7A8B6F, #5a6b4f);">UGC</div>
-                    <div class="ugc-overlay">@</div>
-                </div>
-                <div class="ugc-item">
-                    <div class="img-placeholder" style="background: linear-gradient(135deg, #C5A467, #a08040);">UGC</div>
-                    <div class="ugc-overlay">@</div>
-                </div>
-                <div class="ugc-item">
-                    <div class="img-placeholder" style="background: linear-gradient(135deg, #d4a6b8, #b88a9c);">UGC</div>
-                    <div class="ugc-overlay">@</div>
-                </div>
-                <div class="ugc-item">
-                    <div class="img-placeholder" style="background: linear-gradient(135deg, #1A1A2E, #FF6B35);">UGC</div>
-                    <div class="ugc-overlay">@</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Newsletter -->
-        <section class="newsletter">
-            <div class="section-header">
-                <p class="section-eyebrow">Join the Club</p>
-                <h2 class="section-title">Get 15% Off Your First Order</h2>
-                <p class="section-desc">Plus early access to new prints and seasonal drops before they go live.</p>
-            </div>
-            <form class="newsletter-form" aria-label="Newsletter signup">
-                <input type="email" class="newsletter-input" placeholder="Enter your email" aria-label="Email address" required>
-                <button type="submit" class="newsletter-btn">Subscribe</button>
-            </form>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-grid">
-            <div>
-                <p class="footer-brand">BLOOMERA</p>
-                <p class="footer-tagline">Original prints designed in-house for women who express themselves through what they wear — on the course, at the party, and everywhere in between.</p>
-            </div>
-            <div class="footer-col">
-                <h4>Shop</h4>
-                <ul>
-                    <li><a href="#">New Arrivals</a></li>
-                    <li><a href="#">Dresses</a></li>
-                    <li><a href="#">Golf Collection</a></li>
-                    <li><a href="#">Halloween</a></li>
-                    <li><a href="#">Best Sellers</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Help</h4>
-                <ul>
-                    <li><a href="#">Track Order</a></li>
-                    <li><a href="#">Shipping & Returns</a></li>
-                    <li><a href="#">Size Guide</a></li>
-                    <li><a href="#">Contact Us</a></li>
-                    <li><a href="#">FAQ</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Follow Us</h4>
-                <ul>
-                    <li><a href="#">Instagram</a></li>
-                    <li><a href="#">Pinterest</a></li>
-                    <li><a href="#">TikTok</a></li>
-                    <li><a href="#">Facebook</a></li>
-                </ul>
-            </div>
-        </div>
-        <p class="footer-bottom">&copy; 2026 BLOOMERA. All rights reserved. &middot; Privacy Policy &middot; Terms of Service</p>
-    </footer>
-
-    <script>
-        const slides = document.querySelectorAll('.hero-slide');
-        const dots = document.querySelectorAll('.hero-dot');
-        let current = 0;
-        let interval;
-
-        function goToSlide(n) {
-            slides[current].classList.remove('active');
-            dots[current].classList.remove('active');
-            current = n;
-            slides[current].classList.add('active');
-            dots[current].classList.add('active');
-        }
-
-        function nextSlide() {
-            goToSlide((current + 1) % slides.length);
-        }
-
-        function startAutoplay() {
-            interval = setInterval(nextSlide, 5000);
-        }
-
-        dots.forEach(dot => {
-            dot.addEventListener('click', () => {
-                clearInterval(interval);
-                goToSlide(parseInt(dot.dataset.slide));
-                startAutoplay();
-            });
-        });
-
-        startAutoplay();
-    </script>
+let cart=JSON.parse(localStorage.getItem('bloomera-cart')||'[]');
+let heroIndex=0,heroTimer;
+function saveCart(){localStorage.setItem('bloomera-cart',JSON.stringify(cart));updateCartCount()}
+function updateCartCount(){document.getElementById('cartCount').textContent=cart.reduce((n,i)=>n+i.qty,0)}
+function toast(msg){const el=document.getElementById('toast');el.textContent=msg;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2200)}
+function toggleMobile(){document.getElementById('mobileMenu').classList.toggle('open')}
+function openSearch(){document.getElementById('searchOverlay').style.display='block';document.getElementById('searchInput').focus()}
+function closeSearch(){document.getElementById('searchOverlay').style.display='none'}
+function runSearch(q){q=q.trim().toLowerCase();const box=document.getElementById('searchResults');if(!q){box.innerHTML='';return}const results=products.filter(p=>(p.name+' '+p.category+' '+p.print+' '+p.tags.join(' ')).toLowerCase().includes(q)).slice(0,8);box.innerHTML=results.length?results.map(p=>`<a class="result" href="#/products/${p.slug}" onclick="closeSearch()"><strong>${p.name}</strong><br><span>$${p.price.toFixed(2)}</span></a>`).join(''):'<div class="result">No products found. Try another search or explore New Arrivals.</div>'}
+function productCard(p){return `<article class="product-card"><a href="#/products/${p.slug}" aria-label="${p.name}"><div class="product-media">${p.badge?`<span class="product-badge">${p.badge}</span>`:''}</div></a><div class="product-body"><a href="#/products/${p.slug}" class="product-name">${p.name}</a><div class="product-meta">${p.category==='golf'?'Golf':'Printed Apparel'} · ${p.print}</div><div class="price">$${p.price.toFixed(2)}</div><div class="product-actions"><a class="mini-btn" href="#/products/${p.slug}">View</a><button class="mini-btn primary" onclick="quickAdd('${p.id}')">Add</button></div></div></article>`}
+function quickAdd(id){const p=products.find(x=>x.id===id);const found=cart.find(x=>x.id===id&&x.size==='M');if(found)found.qty++;else cart.push({id,slug:p.slug,name:p.name,price:p.price,size:'M',qty:1});saveCart();toast('Added to cart')}
+function home(){
+document.title='BLOOMERA — Original Prints for Women Who Live Boldly';
+return `<main>
+<section class="hero"><div class="hero-art"></div><div class="hero-inner container"><div class="hero-copy" id="heroCopy"></div></div><div class="hero-dots">${[0,1,2].map(i=>`<button class="dot ${i===0?'active':''}" onclick="setHero(${i})" aria-label="Slide ${i+1}"></button>`).join('')}</div></section>
+<section class="values"><div class="value"><strong>Original Prints</strong><span>Designed in-house</span></div><div class="value"><strong>Made to Order</strong><span>Printed after you order</span></div><div class="value"><strong>Free U.S. Shipping</strong><span>On orders over $59</span></div><div class="value"><strong>Secure Checkout</strong><span>Ready for commerce integration</span></div></section>
+<section class="section"><div class="container"><div class="section-head"><div class="eyebrow">Explore</div><h2>Find Your Dress</h2><p>From the golf course to the dinner table — a print for every part of your life.</p></div><div class="category-grid">
+<a class="category" href="#/collections/dresses"><div class="category-content"><h3>Everyday Dresses</h3><span>Shop Dresses →</span></div></a>
+<a class="category" href="#/collections/golf/golf-dresses"><div class="category-content"><h3>Golf Dresses</h3><span>Shop Golf →</span></div></a>
+<a class="category" href="#/collections/holiday"><div class="category-content"><h3>Holiday Prints</h3><span>Shop Holiday →</span></div></a>
+<a class="category" href="#/collections/new-arrivals"><div class="category-content"><h3>New Arrivals</h3><span>Shop New →</span></div></a>
+</div></div></section>
+<section class="section products-wrap"><div class="container"><div class="section-head"><div class="eyebrow">Fan Favorites</div><h2>Best Sellers</h2><p>The prints customers reach for again and again.</p></div><div class="product-row">${products.filter(p=>p.badge==='Best Seller').slice(0,4).map(productCard).join('')}</div><div style="text-align:center;margin-top:30px"><a class="btn btn-outline" href="#/collections/best-sellers">Shop Best Sellers</a></div></div></section>
+<section class="feature"><div class="feature-art"></div><div class="feature-copy"><div class="eyebrow">Featured Collection</div><h2>The Botanical Garden Series</h2><p>Inspired by botanical forms, vintage illustration and the beauty of everyday gardens. Original prints designed to turn getting dressed into a little moment of discovery.</p><a class="btn btn-dark" href="#/collections/prints/florals">Shop Floral Prints</a></div></section>
+<section class="section"><div class="container"><div class="section-head"><div class="eyebrow">Just Dropped</div><h2>The Fall Edit</h2><p>Autumn-inspired prints in warm tones — from subtle leaves to harvest motifs.</p></div><div class="product-row">${products.filter(p=>p.print==='Seasonal').slice(0,4).map(productCard).join('')}</div></div></section>
+<section class="section"><div class="container"><div class="section-head"><div class="eyebrow">Dress For</div><h2>Shop by Occasion</h2><p>Find the right print for the right moment.</p></div><div class="occasion-grid">
+<a class="occasion" href="#/collections/golf"><div><h3>Golf Day</h3><span>Shop Golf →</span></div></a>
+<a class="occasion" href="#/collections/dresses"><div><h3>Weekend Brunch</h3><span>Shop Dresses →</span></div></a>
+<a class="occasion" href="#/collections/dresses"><div><h3>Date Night</h3><span>Shop Dresses →</span></div></a>
+<a class="occasion" href="#/collections/holiday"><div><h3>Holiday Party</h3><span>Shop Holiday →</span></div></a>
+</div></div></section>
+<section class="story"><div class="story-art"></div><div class="story-copy"><div class="eyebrow">Our Story</div><h2>Prints That Start With an Idea</h2><p>Every BLOOMERA print begins with an idea and becomes something you can actually wear. We design original compositions for women who want their clothes to feel personal — on the course, at the party and everywhere in between.</p><div style="margin-top:26px"><a class="btn btn-outline" href="#/pages/about">Learn More About Us</a></div></div></section>
+<section class="section social"><div class="container"><div class="section-head"><div class="eyebrow">BLOOMERA IN REAL LIFE</div><h2>Style in the Wild</h2><p>Brand-created lifestyle imagery today. Authentic customer content can be added here as the community grows.</p></div><div class="ugc-grid">${['Golf Day','Weekend Brunch','Print Detail','Holiday Mood','Sunday Stroll'].map(x=>`<div class="ugc"><span>${x}</span></div>`).join('')}</div></div></section>
+<section class="newsletter"><div class="container"><div class="eyebrow">The Bloom List</div><h2>Be the First to See New Prints</h2><p>Join our list for early access to seasonal drops, exclusive prints and members-only offers.</p><form class="form" onsubmit="event.preventDefault();toast('Thanks — email capture is ready for your email platform connection.');this.reset()"><input type="email" required placeholder="Enter your email" aria-label="Email address"><button>Subscribe</button></form></div></section>
+</main>`}
+function setHero(i){heroIndex=i;renderHero();document.querySelectorAll('.dot').forEach((d,n)=>d.classList.toggle('active',n===i))}
+function renderHero(){const data=[
+['ORIGINAL PRINTS','Designed to Be<br>Unmistakably You','Original prints designed in-house for women who dress with personality.','Shop New Arrivals','#/collections/new-arrivals'],
+['GOLF COLLECTION','Play Bold,<br>Look Bolder','Golf dresses with original prints that bring personality to the course.','Shop Golf','#/collections/golf'],
+['HALLOWEEN COLLECTION','A Little Spooky.<br>A Lot of Fun.','Playful Halloween prints designed for parties, gatherings and seasonal moments.','Shop Halloween','#/collections/holiday/halloween']
+][heroIndex];document.getElementById('heroCopy').innerHTML=`<div class="eyebrow">${data[0]}</div><h1>${data[1]}</h1><p>${data[2]}</p><a class="btn btn-light" href="${data[4]}">${data[3]}</a>`}
+function startHero(){clearInterval(heroTimer);heroTimer=setInterval(()=>setHero((heroIndex+1)%3),6000)}
+function collectionPage(key){
+const c=collections[key]; if(!c)return notFound();
+const list=products.filter(c.filter);
+document.title=`${c.title} | BLOOMERA`;
+return `<main class="page"><div class="container"><div class="breadcrumbs"><a href="#/">Home</a> / ${c.title}</div><div class="eyebrow">Collection</div><h1 class="page-title">${c.title}</h1><p class="page-desc">${c.desc}</p><div class="toolbar"><div class="filters"><select class="select" onchange="filterCollection('${key}',this.value)"><option value="">All Prints</option><option>Florals</option><option>Abstract</option><option>Seasonal</option><option>Botanical</option></select><select class="select" onchange="filterCollection('${key}',this.value)"><option value="">All Types</option><option value="dresses">Dresses</option><option value="golf">Golf</option><option value="holiday">Holiday</option></select></div><select class="select" onchange="sortCollection('${key}',this.value)"><option value="featured">Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="new">Newest</option></select></div><div id="collectionGrid" class="collection-grid">${list.map(productCard).join('')}</div></div></main>`;
+}
+function filterCollection(key,val){const c=collections[key];let list=products.filter(c.filter);if(['Florals','Abstract','Seasonal','Botanical'].includes(val))list=list.filter(p=>p.print===val);if(['dresses','golf','holiday'].includes(val))list=list.filter(p=>p.category===val);document.getElementById('collectionGrid').innerHTML=list.length?list.map(productCard).join(''):`<div class="empty" style="grid-column:1/-1">No products found. Try another filter or explore New Arrivals.</div>`}
+function sortCollection(key,val){const c=collections[key];let list=products.filter(c.filter);if(val==='low')list.sort((a,b)=>a.price-b.price);if(val==='high')list.sort((a,b)=>b.price-a.price);if(val==='new')list.sort((a,b)=>b.id.localeCompare(a.id));document.getElementById('collectionGrid').innerHTML=list.map(productCard).join('')}
+function productPage(slug){
+const p=products.find(x=>x.slug===slug);if(!p)return notFound();document.title=`${p.name} | BLOOMERA`;
+return `<main class="pdp"><div class="container"><div class="breadcrumbs"><a href="#/">Home</a> / <a href="#/collections/${p.category}">${p.category}</a> / ${p.name}</div><div class="pdp-grid"><div class="gallery">${[1,2,3,4].map(()=>'<div class="gallery-item"></div>').join('')}</div><div class="pdp-info"><div class="pdp-crumb">${p.category==='golf'?'Golf Collection':p.category==='holiday'?'Holiday Collection':'Printed Apparel'}</div><h1>${p.name}</h1><div class="pdp-price">$${p.price.toFixed(2)}</div><p class="pdp-copy">${p.desc}</p><div class="label">Print / Color</div><div class="swatches"><button class="swatch active">${p.print}</button></div><div class="label">Size</div><div class="sizes">${['XS','S','M','L','XL','XXL'].map(s=>`<button class="size ${s==='M'?'active':''}" onclick="selectSize(this)">${s}</button>`).join('')}</div><div class="label">Quantity</div><div class="qty"><button onclick="changePdpQty(-1)">−</button><span id="pdpQty">1</span><button onclick="changePdpQty(1)">+</button></div><button class="add" onclick="addFromPdp('${p.id}')">Add to Cart</button><div class="pdp-note">Made to order. Shipping and return details should be connected to your verified policies before launch.</div><div class="detail-blocks"><div class="detail"><h3>The Print Story</h3><p>${p.story}</p></div><div class="detail"><h3>Fit & Details</h3><p>Product-specific fit notes, measurements and model information should be added from verified product data.</p></div><div class="detail"><h3>Size & Fit</h3><p><a href="#/pages/size-guide"><u>View Size Guide</u></a></p></div><div class="detail"><h3>Fabric & Care</h3><p>Add verified fabric composition and care instructions here. Do not invent performance claims.</p></div><div class="detail"><h3>Shipping & Returns</h3><p><a href="#/pages/shipping"><u>Shipping</u></a> · <a href="#/pages/returns"><u>Returns</u></a></p></div></div></div></div></div></main>`}
+let pdpQty=1,pdpSize='M';function selectSize(el){document.querySelectorAll('.size').forEach(x=>x.classList.remove('active'));el.classList.add('active');pdpSize=el.textContent}function changePdpQty(n){pdpQty=Math.max(1,pdpQty+n);document.getElementById('pdpQty').textContent=pdpQty}
+function addFromPdp(id){const p=products.find(x=>x.id===id);const found=cart.find(x=>x.id===id&&x.size===pdpSize);if(found)found.qty+=pdpQty;else cart.push({id,slug:p.slug,name:p.name,price:p.price,size:pdpSize,qty:pdpQty});pdpQty=1;saveCart();toast('Added to cart')}
+function cartPage(){document.title='Cart | BLOOMERA';if(!cart.length)return `<main class="cart-page"><div class="container"><div class="section-head"><div class="eyebrow">Your Bag</div><h1 class="page-title">Your Cart Is Empty</h1><p>Explore new prints and find something that feels like you.</p><a class="btn btn-dark" href="#/collections/new-arrivals">Shop New Arrivals</a></div></div></main>`;let subtotal=cart.reduce((s,i)=>s+i.price*i.qty,0);return `<main class="cart-page"><div class="container"><div class="eyebrow">Your Bag</div><h1 class="page-title">Shopping Cart</h1><div class="cart-layout"><div>${cart.map((i,idx)=>`<div class="cart-item"><div class="cart-thumb"></div><div><div class="cart-name">${i.name}</div><div class="cart-meta">Size ${i.size} · Made to order</div><div class="cart-controls"><button onclick="changeCart(${idx},-1)">−</button><span>${i.qty}</span><button onclick="changeCart(${idx},1)">+</button><button onclick="removeCart(${idx})">Remove</button></div></div><div class="cart-price">$${(i.price*i.qty).toFixed(2)}</div></div>`).join('')}</div><aside class="summary"><h2>Summary</h2><div class="sumrow"><span>Subtotal</span><strong>$${subtotal.toFixed(2)}</strong></div><div class="sumrow"><span>Shipping</span><span>${subtotal>=59?'Free':'Calculated at checkout'}</span></div><div class="sumrow sumtotal"><span>Total</span><strong>$${subtotal.toFixed(2)}</strong></div><button class="checkout" onclick="toast('Checkout is ready for connection to Shopify or your commerce backend.')">Proceed to Checkout</button><p class="pdp-note">This V2 frontend does not process payment yet.</p></aside></div></div></main>`}
+function changeCart(i,n){cart[i].qty+=n;if(cart[i].qty<=0)cart.splice(i,1);saveCart();render()}function removeCart(i){cart.splice(i,1);saveCart();render()}
+function infoPage(type){const pages={
+about:['Our Story','BLOOMERA is a print-led women’s fashion concept built around original artwork, wearable silhouettes and seasonal storytelling. We design for women who want their clothes to feel personal — on the course, at the party and everywhere in between.'],
+'our-prints':['Our Prints','Every BLOOMERA print starts with an idea. Our goal is to turn original compositions into wearable pieces that feel distinctive without becoming difficult to wear.'],
+'size-guide':['Size Guide','Use verified product measurements here: bust, waist, hip and length. Add your final BLOOMERA measurement chart before launch.'],
+shipping:['Shipping','Add your verified production time, processing time, carrier options, delivery estimates and free-shipping threshold here.'],
+returns:['Returns','Add your verified return window, eligibility rules, final-sale exclusions and return process here.'],
+faq:['FAQ','Add verified answers about sizing, made-to-order production, shipping, returns, order changes and care.'],
+contact:['Contact','Add your customer support email, response time and contact form here.'],
+journal:['Journal','A future editorial space for print stories, seasonal styling, golf lifestyle and behind-the-design content.']
+};const p=pages[type]||pages.about;document.title=`${p[0]} | BLOOMERA`;return `<main class="page"><div class="container" style="max-width:820px"><div class="eyebrow">BLOOMERA</div><h1 class="page-title">${p[0]}</h1><p class="page-desc">${p[1]}</p><div class="detail-blocks"><div class="detail"><h3>Content Ready</h3><p>This page is structurally implemented in the V2 frontend. Replace placeholder policy or operational copy with verified business information before production launch.</p></div></div></div></main>`}
+function notFound(){return `<main class="page"><div class="container"><h1 class="page-title">Page Not Found</h1><p class="page-desc">The page you're looking for doesn't exist.</p><a class="btn btn-dark" href="#/">Back Home</a></div></main>`}
+function render(){
+const hash=location.hash.replace(/^#\/?/,'')||'';let content;
+if(!hash)content=home();
+else if(hash==='cart')content=cartPage();
+else if(hash.startsWith('collections/'))content=collectionPage(hash.slice(12));
+else if(hash.startsWith('products/'))content=productPage(hash.slice(9));
+else if(hash==='pages/about')content=infoPage('about');
+else if(hash==='pages/our-prints')content=infoPage('our-prints');
+else if(hash==='pages/size-guide')content=infoPage('size-guide');
+else if(hash==='pages/shipping')content=infoPage('shipping');
+else if(hash==='pages/returns')content=infoPage('returns');
+else if(hash==='pages/faq')content=infoPage('faq');
+else if(hash==='pages/contact')content=infoPage('contact');
+else if(hash==='blogs/journal')content=infoPage('journal');
+else content=notFound();
+document.getElementById('app').innerHTML=content;updateCartCount();window.scrollTo({top:0,behavior:'instant'});
+if(!hash){renderHero();startHero()}else clearInterval(heroTimer);
+}
+window.addEventListener('hashchange',render);
+document.addEventListener('DOMContentLoaded',()=>{updateCartCount();render()});
+</script>
 </body>
 </html>
